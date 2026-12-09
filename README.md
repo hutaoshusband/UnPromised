@@ -3,8 +3,8 @@
 
 <p align="center">
   <img src="assets/thumbnail.png" alt="UnPromised - Prometheus/WeAreDevs Solved" width="100%" />
-  (output has been improved), image was generated using AI.
 </p>
+    (output has been improved), image was generated using AI.
 
 <p align="center">
   <a href="https://discord.com/invite/dUCNKkS2Ve"><img src="assets/card-discord.svg" alt="Discord Community" width="340" /></a>
