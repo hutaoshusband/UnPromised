@@ -3,6 +3,7 @@
 
 <p align="center">
   <img src="assets/thumbnail.png" alt="UnPromised - Prometheus/WeAreDevs Solved" width="100%" />
+  (output has been improved), image was generated using AI.
 </p>
 
 <p align="center">
